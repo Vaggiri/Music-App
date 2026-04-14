@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Aether Immersive Music Player">
+
+  <title>Aether</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Cross-Origin Isolation for SharedArrayBuffer -->
+  <script src="coi-serviceworker.js"></script>
+</head>
+<body>
+  <!-- SoLoud Web Plugin (required before Flutter bootstrap) -->
+  <script src="assets/packages/flutter_soloud/web/libflutter_soloud_plugin.js" defer></script>
+  <script src="assets/packages/flutter_soloud/web/init_module.js" defer></script>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
